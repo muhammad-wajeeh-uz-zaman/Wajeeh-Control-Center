@@ -10,7 +10,7 @@ Built with pure HTML, CSS, and vanilla JavaScript. No frameworks, dependencies, 
 ## 📸 Project Preview
 
 <p align="center">
-  <img src="Screenshot/Screenshot.png" alt="Project Screenshot" width="90%">
+  <img width="1595" height="769" alt="image" src="https://github.com/user-attachments/assets/deb6986f-0877-4d2a-8c79-c8d267b3e8a0" />
 </p>
 
 ---
